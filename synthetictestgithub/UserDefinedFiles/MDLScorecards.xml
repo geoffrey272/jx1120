@@ -52,5 +52,6 @@
     <Import File="Scorecard\TestScorecardLayout-20261202081914.UserBased.xml" />
     <Import File="Scorecard\TestScorecardLayout-20261210090228.UserBased.xml" />
     <Import File="Scorecard\TestScorecardLayout-20261210093611.UserBased.xml" />
+    <Import File="Scorecard\CstClosedPullRequest-20261210100449.UserBased.xml" />
   </Imports>
 </Mdl>
